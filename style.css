@@ -1,0 +1,139 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    color: #f8fafc;
+    background:
+        radial-gradient(ellipse at top left, #25205a 0%, transparent 45%),
+        radial-gradient(ellipse at bottom right, #102e50 0%, transparent 45%),
+        #080b16;
+    padding: 50px 20px;
+}
+
+header {
+    max-width: 850px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 48px;
+    font-weight: 800;
+    letter-spacing: -2px;
+    background: linear-gradient(90deg, #60a5fa, #a78bfa, #e879f9);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+header p {
+    color: #94a3b8;
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+main {
+    max-width: 650px;
+    margin: auto;
+    padding: 32px;
+    background: rgba(19, 25, 45, 0.88);
+    border: 1px solid #293653;
+    border-radius: 22px;
+    box-shadow: 0 20px 70px rgba(0, 0, 0, 0.4);
+}
+
+main h2 {
+    font-size: 24px;
+    margin-bottom: 24px;
+}
+
+input {
+    width: 100%;
+    padding: 16px;
+    border-radius: 12px;
+    border: 1px solid #33415f;
+    background: #0c1223;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    margin-bottom: 14px;
+}
+
+input:focus {
+    border-color: #818cf8;
+    box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.15);
+}
+
+button {
+    border: none;
+    border-radius: 12px;
+    padding: 14px 22px;
+    color: white;
+    background: linear-gradient(100deg, #6366f1, #a855f7);
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.3);
+}
+
+#progress {
+    color: #94a3b8;
+    margin: 25px 0 15px;
+    font-size: 14px;
+}
+
+#taskList {
+    list-style: none;
+}
+
+#taskList li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px;
+    margin-top: 10px;
+    background: #111a2e;
+    border: 1px solid #293653;
+    border-radius: 12px;
+    color: #e2e8f0;
+}
+
+#taskList li button {
+    padding: 8px 12px;
+    background: #312044;
+    color: #e9a8ff;
+    font-size: 12px;
+}
+
+#taskList li.completed {
+    opacity: 0.55;
+    text-decoration: line-through;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 30px 14px;
+    }
+
+    header h1 {
+        font-size: 38px;
+    }
+
+    main {
+        padding: 22px;
+    }
+}
