@@ -309,3 +309,58 @@ button:hover {
         padding: 0 20px;
     }
 }
+
+.leaderboard-panel {
+    margin-top: 24px;
+    padding: 26px;
+    border: 1px solid #345b8c;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #142c4c, #10182d);
+}
+
+.leaderboard-subtitle {
+    color: #91a9c8;
+    font-size: 13px;
+    margin-top: 8px;
+    margin-bottom: 20px;
+}
+
+.leaderboard-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.leader-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 15px;
+    background: #1b2c47;
+    border: 1px solid #345078;
+    border-radius: 9px;
+}
+
+.rank {
+    font-size: 20px;
+    font-weight: 900;
+    width: 25px;
+}
+
+.gold { color: #ffd700; }
+.silver { color: #c0c0c0; }
+.bronze { color: #cd7f32; }
+
+.player-icon {
+    font-size: 25px;
+}
+
+.player-name {
+    flex: 1;
+    font-weight: 700;
+}
+
+.leader-row strong {
+    color: #63c8ff;
+    font-size: 14px;
+}
