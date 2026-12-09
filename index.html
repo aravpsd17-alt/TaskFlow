@@ -4,30 +4,83 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TaskFlow</title>
+    <title>TaskFlow | Battle HQ</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>TaskFlow</h1>
-        <p>Organise your day, one task at a time.</p>
+    <header class="topbar">
+        <h1>TASK<span>FLOW</span></h1>
+        <div class="player-tag">⚡ PLAYER HQ</div>
     </header>
 
-    <main>
-        <h2>My Tasks</h2>
+    <main class="dashboard">
 
-        <input
-            type="text"
-            id="taskInput"
-            placeholder="Enter a new task..."
-        >
+        <section class="hero">
+            <div>
+                <p class="eyebrow">YOUR PRODUCTIVITY JOURNEY</p>
+                <h2>WELCOME BACK, PLAYER.</h2>
+                <p>Complete quests. Earn XP. Level up.</p>
+            </div>
+            <div class="level-badge">
+                <span>LEVEL</span>
+                <strong id="playerLevel">1</strong>
+            </div>
+        </section>
 
-        <button id="addButton">Add Task</button>
+        <section class="stats">
+            <div class="stat-card">
+                <span>⚡ TOTAL XP</span>
+                <strong id="totalXP">0</strong>
+            </div>
+            <div class="stat-card">
+                <span>🎯 TASKS DONE</span>
+                <strong id="completedCount">0</strong>
+            </div>
+            <div class="stat-card">
+                <span>🔥 QUEST STREAK</span>
+                <strong id="streak">0</strong>
+            </div>
+        </section>
 
-        <p id="progress">Completed: 0 / 0</p>
+        <section class="xp-panel">
+            <div class="xp-heading">
+                <h3>LEVEL PROGRESS</h3>
+                <span id="xpText">0 / 100 XP</span>
+            </div>
+            <div class="xp-track">
+                <div id="xpBar" class="xp-fill"></div>
+            </div>
+        </section>
 
-        <ul id="taskList"></ul>
+        <section class="quest-panel">
+            <p class="eyebrow">DAILY CHALLENGES</p>
+            <h2>YOUR QUESTS</h2>
+            <p>Every completed task brings you closer to the next level.</p>
+
+            <div class="quest">
+                <span>🎯</span>
+                <div>
+                    <strong>Complete your first task</strong>
+                    <p>Reward: 50 XP</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="tasks-panel">
+            <p class="eyebrow">MISSION CONTROL</p>
+            <h2>MY MISSIONS</h2>
+
+            <div class="task-input">
+                <input id="taskInput" type="text"
+                    placeholder="Enter your next mission...">
+                <button id="addButton">+ ADD MISSION</button>
+            </div>
+
+            <p id="progress">Completed: 0 / 0</p>
+            <ul id="taskList"></ul>
+        </section>
+
     </main>
 
     <script src="script.js"></script>
